@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">
+<title>Propuesta – {{nombre}}</title>
+<style>
+ body{margin:0;font-family:Helvetica,Arial,sans-serif;background:#f6f8fa;}
+ .mind{position:relative;width:595px;height:842px;background:#fff;margin:0 auto;}
+ .center{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+         width:160px;height:160px;border-radius:50%;background:#ff6b6b;color:#fff;
+         display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;box-shadow:0 4px 10px rgba(0,0,0,.2);}
+ .branch{position:absolute;width:180px;padding:12px;border-radius:10px;
+         background:#ffd9da;color:#333;font-size:13px;box-shadow:0 2px 5px rgba(0,0,0,.15);}
+ .branch::before{content:"";position:absolute;width:2px;background:#944;top:50%;left:-30px;height:2px;}
+ .b1{top:20%;left:60%}.b1::before{width:30px;}
+ .b2{top:50%;left:60%}.b2::before{width:30px;}
+ .b3{top:70%;left:60%}.b3::before{width:30px;}
+</style></head><body>
+<div class="mind">
+ <div class="center">{{nombre}}</div>
+ <div class="branch b1"><b>Estrategia Nutricional</b><br>{{estrategia_nutricional}}</div>
+ <div class="branch b2"><b>Actividad Física</b><br>{{plan_ejercicio}}</div>
+ <div class="branch b3"><b>Seguimiento</b><br>Revisión semanal y ajustes</div>
+</div>
+</body></html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">
+<title>Resumen – {{nombre}}</title>
+<style>
+ body{margin:0;font-family:Helvetica,Arial,sans-serif;background:#f6f8fa;}
+ .mind{position:relative;width:595px;height:842px;background:#fff;margin:0 auto;}
+ .center{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+         width:160px;height:160px;border-radius:50%;background:#0d6efd;color:#fff;
+         display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;box-shadow:0 4px 10px rgba(0,0,0,.2);}
+ .branch{position:absolute;width:140px;padding:12px;border-radius:10px;
+         background:#ffe484;color:#333;font-size:14px;box-shadow:0 2px 5px rgba(0,0,0,.15);}
+ .branch::before{content:"";position:absolute;width:2px;background:#555;top:50%;left:-20px;height:2px;}
+ .b1{top:20%;left:60%}.b1::before{left:-2px;width:20px;}
+ .b2{top:70%;left:60%}.b2::before{left:-2px;width:20px;}
+ .b3{top:45%;left:-5%}.b3::before{right:-20px;left:auto;width:20px;}
+</style></head><body>
+<div class="mind">
+ <div class="center">{{nombre}}</div>
+ <div class="branch b1"><b>Edad</b><br>{{edad}}</div>
+ <div class="branch b2"><b>Peso</b><br>{{peso}} kg</div>
+ <div class="branch b3"><b>Objetivo</b><br>{{objetivo_principal}}</div>
+</div>
+</body></html>

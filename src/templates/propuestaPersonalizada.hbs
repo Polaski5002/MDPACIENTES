@@ -1,0 +1,31 @@
+# Propuesta Personalizada para {{nombre}} {{apellidos}}
+## {{programa_titulo}}
+
+---
+
+## 👋 Presentación
+Hola, {{nombre}}.  
+Tras evaluar tus metas y estilo de vida, te propongo el **{{programa_titulo}}**.
+
+---
+
+## ✅ ¿Por qué este programa es ideal para ti?
+{{#each razones}}
+- {{this}}
+{{/each}}
+
+---
+
+## 🎯 Cómo este programa responde a tus Objetivos SMART
+{{#each objetivos}}
+### {{@index+1}}. {{titulo}}
+{{#each puntos}}
+- {{this}}
+{{/each}}
+
+{{/each}}
+
+---
+
+## 🚀 Conclusión y Llamado a la Acción
+{{conclusion}}

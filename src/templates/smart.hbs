@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">
+<title>SMART – {{nombre}}</title>
+<style>
+ body{margin:0;font-family:Helvetica,Arial,sans-serif;background:#f6f8fa;}
+ .mind{position:relative;width:595px;height:842px;background:#fff;margin:0 auto;}
+ .center{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+         width:160px;height:160px;border-radius:50%;background:#20c997;color:#fff;
+         display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;box-shadow:0 4px 10px rgba(0,0,0,.2);}
+ .branch{position:absolute;width:160px;padding:12px;border-radius:10px;
+         background:#e9ecef;color:#212529;font-size:13px;box-shadow:0 2px 5px rgba(0,0,0,.15);}
+ .branch::before{content:"";position:absolute;width:2px;background:#666;top:50%;left:-25px;height:2px;}
+ .b1{top:10%;left:60%}.b1::before{width:25px;}
+ .b2{top:30%;left:60%}.b2::before{width:25px;}
+ .b3{top:50%;left:60%}.b3::before{width:25px;}
+ .b4{top:70%;left:60%}.b4::before{width:25px;}
+ .b5{top:50%;left:-15%}.b5::before{right:-25px;left:auto;width:25px;}
+</style></head><body>
+<div class="mind">
+ <div class="center">SMART</div>
+ <div class="branch b1"><b>Específico</b><br>{{objetivo_principal}}</div>
+ <div class="branch b2"><b>Medible</b><br>{{meta_medible}}</div>
+ <div class="branch b3"><b>Alcanzable</b><br>{{meta_alcanzable}}</div>
+ <div class="branch b4"><b>Relevante</b><br>{{meta_relevante}}</div>
+ <div class="branch b5"><b>Tiempo</b><br>{{meta_tiempo}}</div>
+</div>
+</body></html>
