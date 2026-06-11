@@ -1,0 +1,24 @@
+{
+  "name": "gpt-pacientes",
+  "version": "1.0.0",
+  "description": "API que genera informes de pacientes (Markdown/PDF) a partir de datos en Google Sheets.",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@notionhq/client": "^2.2.15",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "googleapis": "^144.0.0",
+    "handlebars": "^4.7.8",
+    "markmap-cli": "^0.18.0",
+    "openai": "^4.77.0",
+    "puppeteer": "^23.11.1"
+  }
+}

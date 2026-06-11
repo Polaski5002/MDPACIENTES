@@ -2,6 +2,9 @@ import { promises as fs } from 'fs';
 import path from 'path';
 import Handlebars from 'handlebars';
 
+/* Helper para numeración 1-based dentro de {{#each}} (Handlebars no permite aritmética inline) */
+Handlebars.registerHelper('inc', value => parseInt(value, 10) + 1);
+
 /* Utilidad para elegir el primer campo existente */
 function pick(p, ...keys){ for(const k of keys) if(p[k]) return p[k]; return ''; }
 

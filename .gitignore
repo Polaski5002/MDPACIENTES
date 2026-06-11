@@ -6,8 +6,14 @@ node_modules/
 
 # Claves privadas
 keys/
-*.json
+credentials*.json
+service-account*.json
+gcp-*.json
 *.pem
+
+# No ignorar los archivos de configuración del proyecto
+!package.json
+!package-lock.json
 
 # Archivos generados
 output/
